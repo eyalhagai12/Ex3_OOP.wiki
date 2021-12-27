@@ -61,4 +61,10 @@ make_shortest_list(destination):
 
 # Traveling Saleman Problem
 
-FILL
+Given a list of nodes (cities), the algorithm searches for the shortest route going through the all the given nodes.
+This function returns a list of the id's of the nodes (representing the path, each node in index i is connected to the node in index i + 1 and the node in index i - 1).
+in this algorithm we choose an arbitrary node, and find the closest node to it that is also in the list of given nodes (cities) using djikstra, then we find the shortest path between them. this we do with all unvisited nodes in the list of given nodes (cities), thus because the shortest path between a subset of nodes is comprised of the shortest paths between every two adjacent cities (by adjacent we mean closest out of the other cities) the path we get is almost optimal (depends on the starting node)
+
+```
+
+```
