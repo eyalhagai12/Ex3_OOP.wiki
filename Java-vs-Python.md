@@ -11,3 +11,30 @@ These tests are run on the graphs G1, G2 and G3 which are in the data_test folde
 All tests were run at once, immediately one after another.
 Runtimes are:  
 
+<p align="center">
+<img src="https://github.com/eyalhagai12/Ex3_OOP/blob/master/images/initial/result.png">
+</p>  
+
+This is surprising since python's runtime should be worse than java's.  
+
+# 1000 Nodes Test  
+
+These tests are run on the graphs G1, G2, G3 and 1000Nodes.  
+The latter is a custom graph and it was too big for GitHub.  
+All tests were run at once, immediately one after another.  
+Runtimes are:  
+
+<p align="center">
+<img src="https://github.com/eyalhagai12/Ex3_OOP/blob/master/images/1000/result.png">
+</p> 
+
+# 10,000 Nodes Test  
+
+These tests are run on the graphs G1, G2, G3, 1000Nodes and 10000Nodes.  
+The last two are custom graphs and were too big for GitHub.  
+All tests were run at once, immediately one after another.  
+Runtimes are:  
+
+<p align="center">
+<img src="https://github.com/eyalhagai12/Ex3_OOP/blob/master/images/10000/result.png">
+</p> 
