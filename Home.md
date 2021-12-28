@@ -1,6 +1,6 @@
 <h1 align="center">Welcome to the Ex3_OOP wiki!</h1>
 
-# Table of contents
+<h2>Table Of Contents</h2>
 
 ### [Algorithms](https://github.com/eyalhagai12/Ex3_OOP/wiki/Algorithms)
 1. [Dijkstra Algorithm](https://github.com/eyalhagai12/Ex3_OOP/wiki/Algorithms#dijkstra-algorithm)
@@ -13,7 +13,7 @@
 3. [1000 Nodes Test](https://github.com/eyalhagai12/Ex3_OOP/wiki/Java-vs-Python#1000-nodes-test)
 4. [10,000 Nodes Test](https://github.com/eyalhagai12/Ex3_OOP/wiki/Java-vs-Python#10000-nodes-test)
 
-<h2 align="center">Preview</h2>
+<h2>Preview</h2>
 
 <p align="center">
 <h3><u>TSP</u>:</h3>
