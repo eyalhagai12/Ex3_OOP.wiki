@@ -5,6 +5,13 @@ Python and Java are two of the most popular and robust programming languages. Ja
 While Java programs are compiled directly, Python is interpreted which slows down Python programs during runtime.  
 Variable's type is determined during runtime and this increases the workload of the interpreter.  
 
+**The specifications of the PC that the tests were run on:**  
+CPU: Intel® Core™ i7-11375H  
+GPU: Nvidia GeForce RTX 3050 Ti  
+RAM: 16GB  
+OS: Fedora Linux 34 (Workstation Edition)
+
+
 # Initial Tests  
 
 These tests are run on the graphs G1, G2 and G3 which are in the data_test folder.  
